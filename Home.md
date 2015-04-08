@@ -1,8 +1,5 @@
 This is based on the excellent [Laravel forum solution written by Atrakeur](https://github.com/Atrakeur/laravel-forum). It's structured in the same way, but introduces a lot of features and minor improvements throughout.
 
-* [Laravel 4 version](https://github.com/Riari/laravel-forum/tree/laravel-4).
-* [Laravel 5 version](https://github.com/Riari/laravel-forum).
-
 ## Documentation
 
 * [Installation (L4)](https://github.com/Riari/laravel-forum/blob/laravel-4/readme.md)
