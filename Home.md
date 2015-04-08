@@ -2,8 +2,8 @@ This is based on the excellent [Laravel forum solution written by Atrakeur](http
 
 ## Documentation
 
-* [Installation (L4)](https://github.com/Riari/laravel-forum/blob/laravel-4/readme.md)
-* [Installation (L5)](https://github.com/Riari/laravel-forum/blob/laravel-5/readme.md)
+* [Installation (Laravel 4)](https://github.com/Riari/laravel-forum/blob/laravel-4/readme.md)
+* [Installation (Laravel 5)](https://github.com/Riari/laravel-forum/blob/laravel-5/readme.md)
 * [Customisation](https://github.com/Riari/laravel-forum/wiki/customisation)
 
 ## Goals
