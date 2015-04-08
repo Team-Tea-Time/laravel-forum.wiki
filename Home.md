@@ -69,4 +69,4 @@ You can customise this behaviour simply by overriding the views.
 
 I don't know French very well and as such I'm relying heavily on Google Translate to keep the French strings up to date. If I derped on any of them, please let me know so I can fix them!
 
-Also, feel free to provide translations for languages that aren't yet supported. You can find the language files [here](https://github.com/Riari/laravel-forum/tree/laravel-5/src/translations).
+Also, feel free to provide translations for languages that aren't yet supported. You can find the language files [here](https://github.com/Riari/laravel-forum/tree/laravel-4/src/lang) (L4) or [here](https://github.com/Riari/laravel-forum/tree/laravel-5/src/translations) (L5).
