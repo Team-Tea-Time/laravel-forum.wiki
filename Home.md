@@ -4,7 +4,7 @@ This is based on the excellent [Laravel forum solution written by Atrakeur](http
 
 * [Installation (Laravel 4)](https://github.com/Riari/laravel-forum/blob/laravel-4/readme.md)
 * [Installation (Laravel 5)](https://github.com/Riari/laravel-forum/blob/laravel-5/readme.md)
-* [Customisation](https://github.com/Riari/laravel-forum/wiki/customisation)
+* [Customisation](https://github.com/Riari/laravel-forum/wiki/Customisation)
 
 ## Goals
 
