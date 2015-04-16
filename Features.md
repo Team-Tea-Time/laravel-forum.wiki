@@ -41,6 +41,6 @@ A tagging system can be application-wide and in most cases probably should be. E
 There are many different editors and parsers that could fill this gap, and you might want to use your choice of editor for more than just forum post authoring - so it's not included by default. However, it's very easy to integrate an editor of your choice and you can achieve that without changing any of the forum files except for a few views (i.e. the post textarea and post content). If you're looking for a nice markdown editor, for example, take a look at [lepture/editor](https://github.com/lepture/editor). I personally use that in conjunction with [cebe/markdown](https://github.com/cebe/markdown) for one of my apps.
 
 #### Other examples...
-Take a look at [fluxBB's list unfeatures](http://fluxbb.org/docs/unfeatures), which follows a similar principle and most of the examples given there probably apply here too.
+Take a look at [fluxBB's list of unfeatures](http://fluxbb.org/docs/unfeatures). This follows a similar principle and most of the examples given there probably apply here too.
 
 **All of the above said**, don't be discouraged from suggesting features in the [issue tracker](https://github.com/Riari/laravel-forum/issues). I'm not going to reject anything without good reason! Pull requests are also very welcome.
