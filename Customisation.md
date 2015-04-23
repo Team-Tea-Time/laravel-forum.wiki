@@ -8,4 +8,4 @@ You can override any of the methods in the controller to adjust the behaviour of
 
 ## Views
 
-You can modify the views as published in `app/views/packages/riari/laravel-forum` (L4) or `resources/views/vendor/riari/laravel-forum` (L5). I suggest editing the master view to make it extend your app's main layout to easily integrate the forum with your design.
+You can modify the views as published in `app/views/packages/riari/laravel-forum` (L4) or `resources/views/vendor/forum` (L5). I suggest editing the master view to make it extend your app's main layout to easily integrate the forum with your design.
