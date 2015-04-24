@@ -15,4 +15,4 @@ In addition to an overridable main controller, the package also provides extensi
 
 ### Demo
 
-You can view a simple demo online at http://laravel-forum-demo.ricko.me/. The demo source is available at https://github.com/Riari/laravel-forum-demo.
+You can view a simple demo online at http://laravel-forum.teamteatime.net/. The demo source is available at https://github.com/Team-Tea-Time/laravel-forum-demo.
