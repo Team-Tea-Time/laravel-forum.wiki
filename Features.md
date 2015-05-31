@@ -21,13 +21,20 @@
  * Default views written with [Bootstrap](http://getbootstrap.com/) compatibility in mind
  * Multilingual (English and French translations available out of the box)
 
+### Planned features & improvements
+
+* More thread actions, such as moving between categories and editing thread titles
+* Events
+* Improved permissions handling using Middleware
+* Configurable caching of threads and posts
+
 ### 'Blacklisted' features
 
-Certain types of feature or functionality may seem like obvious additions to consider for a forum, but will likely never make an appearance in this package. Some of them are features that are commonly seen in other forum solutions and as such the question "X forum supports Y, why doesn't this?" sometimes crops up.
+Certain types of feature or functionality may seem like obvious additions to consider for a forum, but will likely never make an appearance in this package. Some of them are features that are commonly seen in other forum solutions and as such the question "X forum supports Z, why doesn't this?" sometimes crops up.
 
-The simple answer to that is that the focus of this package is to provide functionality that is strictly relevant to forum categories, threads and posts. If it doesn't do something that isn't pertinent to at least one of those three, it probably won't be considered.
+The simple answer to that is that the focus of this package is to provide functionality that is strictly relevant to forum categories, threads and posts. Much like Laravel itself and the vast majority of packages built for it, it's designed with developers in mind, and if a feature or change falls outside the scope of "things this package should inherently do", it probably won't be considered.
 
-Some examples of features I _**won't**_ consider are:
+Some examples of such features are:
 
 #### User-specific functionality (e.g. authentication, profiles, role system)
 Some of this is baked into Laravel already and there are lots of packages that can provide the rest. If you're looking for well-supplemented authentication, roles and permissions, I highly recommend looking at [Zizaco/confide](https://github.com/Zizaco/confide) and [Zizaco/entrust](https://github.com/Zizaco/entrust). Entrust especially works very well with the permission callbacks in this package.
