@@ -24,6 +24,7 @@
 ### Planned features & improvements
 
 * More thread actions, such as moving between categories and editing thread titles
+* Bulk editing of threads and posts (e.g. deletion and moving)
 * Events
 * Improved permissions handling using Middleware
 * Configurable caching of threads and posts
