@@ -25,7 +25,9 @@
 
 * More thread actions, such as moving between categories and editing thread titles
 * Bulk editing of threads and posts (e.g. deletion and moving)
-* Events
+* Handling of controller actions via jobs
+* New RESTful API to provide better integration options (e.g. for use with JS frameworks)
+* Events per job
 * Improved permissions handling using Middleware
 * Configurable caching of threads and posts
 
