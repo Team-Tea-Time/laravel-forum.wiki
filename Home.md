@@ -1,5 +1,7 @@
 This is based on the excellent [Laravel forum solution written by Atrakeur](https://github.com/Atrakeur/laravel-forum). It's structured in the same way, but introduces a lot of features and minor improvements throughout.
 
+> The wiki is not up to date with 3.0. New documentation covering all versions will be published on [teamteatime.net](http://teamteatime.net/) soon.
+
 ## Documentation
 
 * [Installation (Laravel 4)](https://github.com/Riari/laravel-forum/blob/laravel-4/readme.md)
